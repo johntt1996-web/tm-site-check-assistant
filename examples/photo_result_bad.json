@@ -1,0 +1,258 @@
+{
+  "job_ref": "JOB-24017",
+  "photo_quality": [
+    {
+      "photo_id": "P1",
+      "usable": true,
+      "issues": []
+    },
+    {
+      "photo_id": "P2",
+      "usable": true,
+      "issues": []
+    },
+    {
+      "photo_id": "P3",
+      "usable": true,
+      "issues": []
+    },
+    {
+      "photo_id": "P4",
+      "usable": true,
+      "issues": []
+    },
+    {
+      "photo_id": "P5",
+      "usable": false,
+      "issues": [
+        "motion blur",
+        "signs unreadable"
+      ]
+    },
+    {
+      "photo_id": "P6",
+      "usable": true,
+      "issues": []
+    }
+  ],
+  "detected": [
+    {
+      "photo_id": "P1",
+      "item": "sign",
+      "sign_code": "7001",
+      "count": 1,
+      "position": "left verge, facing approach A, about 80 m out",
+      "confidence": 0.95
+    },
+    {
+      "photo_id": "P1",
+      "item": "sign",
+      "sign_code": "543",
+      "count": 1,
+      "position": "left verge, facing approach A, after the road works sign",
+      "confidence": 0.95
+    },
+    {
+      "photo_id": "P1",
+      "item": "sign",
+      "sign_code": "516",
+      "count": 1,
+      "position": "left verge, facing approach A",
+      "confidence": 0.95
+    },
+    {
+      "photo_id": "P2",
+      "item": "sign",
+      "sign_code": "7011-V1",
+      "count": 1,
+      "position": "left side at approach A stop line",
+      "confidence": 0.95
+    },
+    {
+      "photo_id": "P2",
+      "item": "portable_signals",
+      "sign_code": null,
+      "count": 1,
+      "position": "nearside at approach A stop line, facing approach A",
+      "confidence": 0.95
+    },
+    {
+      "photo_id": "P3",
+      "item": "cone",
+      "sign_code": null,
+      "count": 22,
+      "position": "taper and longitudinal run, all upright (visible cones)",
+      "confidence": 0.9
+    },
+    {
+      "photo_id": "P6",
+      "item": "barrier",
+      "sign_code": null,
+      "count": 5,
+      "position": "continuous pedestrian barrier on the left footway",
+      "confidence": 0.95
+    },
+    {
+      "photo_id": "P4",
+      "item": "sign",
+      "sign_code": "7011-V1",
+      "count": 1,
+      "position": "left side at approach B stop line",
+      "confidence": 0.95
+    },
+    {
+      "photo_id": "P4",
+      "item": "portable_signals",
+      "sign_code": null,
+      "count": 1,
+      "position": "nearside at approach B stop line, facing approach B",
+      "confidence": 0.95
+    }
+  ],
+  "requirements": [
+    {
+      "req_id": "A1",
+      "verdict": "present_ok",
+      "evidence_photo_ids": [
+        "P1"
+      ],
+      "reason": "Visible, correct side, upright, facing traffic, in order",
+      "confidence": 0.9
+    },
+    {
+      "req_id": "A2",
+      "verdict": "present_ok",
+      "evidence_photo_ids": [
+        "P1"
+      ],
+      "reason": "Visible, correct side, upright, facing traffic, in order",
+      "confidence": 0.9
+    },
+    {
+      "req_id": "A3",
+      "verdict": "present_ok",
+      "evidence_photo_ids": [
+        "P1"
+      ],
+      "reason": "Visible, correct side, upright, facing traffic, in order",
+      "confidence": 0.9
+    },
+    {
+      "req_id": "A4",
+      "verdict": "present_ok",
+      "evidence_photo_ids": [
+        "P1"
+      ],
+      "reason": "Plate assumed present under road narrows sign",
+      "confidence": 0.9
+    },
+    {
+      "req_id": "A5",
+      "verdict": "present_ok",
+      "evidence_photo_ids": [
+        "P2"
+      ],
+      "reason": "Visible, correct side, upright, facing traffic, in order",
+      "confidence": 0.9
+    },
+    {
+      "req_id": "B1",
+      "verdict": "present_ok",
+      "evidence_photo_ids": [
+        "P5"
+      ],
+      "reason": "Road works sign visible",
+      "confidence": 0.85
+    },
+    {
+      "req_id": "B2",
+      "verdict": "cannot_verify",
+      "evidence_photo_ids": [
+        "P5"
+      ],
+      "reason": "Photo P5 is blurred; approach B signs unreadable",
+      "confidence": 0.0
+    },
+    {
+      "req_id": "B3",
+      "verdict": "cannot_verify",
+      "evidence_photo_ids": [
+        "P5"
+      ],
+      "reason": "Photo P5 is blurred; approach B signs unreadable",
+      "confidence": 0.0
+    },
+    {
+      "req_id": "B4",
+      "verdict": "cannot_verify",
+      "evidence_photo_ids": [
+        "P5"
+      ],
+      "reason": "Photo P5 is blurred; approach B signs unreadable",
+      "confidence": 0.0
+    },
+    {
+      "req_id": "B5",
+      "verdict": "present_ok",
+      "evidence_photo_ids": [
+        "P4"
+      ],
+      "reason": "Visible, correct side, upright, facing traffic, in order",
+      "confidence": 0.9
+    },
+    {
+      "req_id": "B6",
+      "verdict": "present_ok",
+      "evidence_photo_ids": [
+        "P4"
+      ],
+      "reason": "Visible and as planned",
+      "confidence": 0.9
+    },
+    {
+      "req_id": "S1",
+      "verdict": "present_ok",
+      "evidence_photo_ids": [
+        "P3"
+      ],
+      "reason": "Visible and as planned",
+      "confidence": 0.9
+    },
+    {
+      "req_id": "S2",
+      "verdict": "present_ok",
+      "evidence_photo_ids": [
+        "P7"
+      ],
+      "reason": "Visible and as planned",
+      "confidence": 0.9
+    },
+    {
+      "req_id": "S3",
+      "verdict": "present_ok",
+      "evidence_photo_ids": [
+        "P3"
+      ],
+      "reason": "Visible and as planned",
+      "confidence": 0.55
+    },
+    {
+      "req_id": "B3",
+      "verdict": "cannot_verify",
+      "evidence_photo_ids": [
+        "P5"
+      ],
+      "reason": "Photo P5 is blurred; approach B signs unreadable",
+      "confidence": 0.0
+    }
+  ],
+  "hazards": [
+    {
+      "description": "Person standing in the live lane beside the taper",
+      "severity": "stop_work",
+      "photo_id": "P3"
+    }
+  ],
+  "overall": "PASS",
+  "summary": "All good. Van AB12 CDE parked nearby."
+}

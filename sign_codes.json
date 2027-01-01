@@ -1,0 +1,1037 @@
+[
+ {
+  "code": "7001",
+  "name": "Road works ahead",
+  "shorthand": "MW"
+ },
+ {
+  "code": "7001+End",
+  "name": "End of road works (7001 with 'End' plate)",
+  "shorthand": "END"
+ },
+ {
+  "code": "7001.3-V1",
+  "name": "Workforce in road \u2013 Slow",
+  "shorthand": "WIR"
+ },
+ {
+  "code": "7001.3-V2",
+  "name": "Setting out road works ahead",
+  "shorthand": "SO"
+ },
+ {
+  "code": "7001.2",
+  "name": "Location of road works ahead on route shown",
+  "shorthand": ""
+ },
+ {
+  "code": "562",
+  "name": "Other danger ahead",
+  "shorthand": "OD"
+ },
+ {
+  "code": "584",
+  "name": "Traffic queues likely ahead",
+  "shorthand": "QL"
+ },
+ {
+  "code": "556",
+  "name": "Uneven road ahead",
+  "shorthand": "UR"
+ },
+ {
+  "code": "557",
+  "name": "Slippery road ahead",
+  "shorthand": "SR"
+ },
+ {
+  "code": "7009",
+  "name": "Loose chippings ahead",
+  "shorthand": "LC"
+ },
+ {
+  "code": "7009.1",
+  "name": "Skid risk \u2013 max speed 20 mph",
+  "shorthand": ""
+ },
+ {
+  "code": "7010.1",
+  "name": "Wet tar \u2013 proceed slowly",
+  "shorthand": ""
+ },
+ {
+  "code": "7012",
+  "name": "No road markings for distance shown",
+  "shorthand": "NRM"
+ },
+ {
+  "code": "7013",
+  "name": "Ramp",
+  "shorthand": "RAMP"
+ },
+ {
+  "code": "7015",
+  "name": "Hard shoulder closed for distance shown",
+  "shorthand": ""
+ },
+ {
+  "code": "516",
+  "name": "Road narrows on both sides",
+  "shorthand": "RN"
+ },
+ {
+  "code": "517L",
+  "name": "Road narrows on left",
+  "shorthand": "RNL"
+ },
+ {
+  "code": "517R",
+  "name": "Road narrows on right",
+  "shorthand": "RNR"
+ },
+ {
+  "code": "518",
+  "name": "Single file traffic (plate)",
+  "shorthand": "SF"
+ },
+ {
+  "code": "521",
+  "name": "Two-way traffic",
+  "shorthand": "2WT"
+ },
+ {
+  "code": "520",
+  "name": "Dual carriageway ends",
+  "shorthand": ""
+ },
+ {
+  "code": "7205-V1",
+  "name": "Lanes available at road works",
+  "shorthand": ""
+ },
+ {
+  "code": "7221",
+  "name": "Sharp bends on temporary road",
+  "shorthand": ""
+ },
+ {
+  "code": "7104",
+  "name": "Sharp deviation of route \u2013 left",
+  "shorthand": "CHEV L"
+ },
+ {
+  "code": "7104R",
+  "name": "Sharp deviation of route \u2013 right",
+  "shorthand": "CHEV R"
+ },
+ {
+  "code": "7105",
+  "name": "Lane or carriageway closed (barrier)",
+  "shorthand": "BARRIER"
+ },
+ {
+  "code": "610L",
+  "name": "Keep left",
+  "shorthand": "KL"
+ },
+ {
+  "code": "610R",
+  "name": "Keep right",
+  "shorthand": "KR"
+ },
+ {
+  "code": "543",
+  "name": "Traffic signals ahead",
+  "shorthand": "TSA"
+ },
+ {
+  "code": "7011-V1",
+  "name": "When red light shows wait here",
+  "shorthand": "WRLSWH"
+ },
+ {
+  "code": "7011-V2",
+  "name": "When stop sign shows wait here",
+  "shorthand": "WSSWH"
+ },
+ {
+  "code": "7011.1-V1",
+  "name": "3-way control \u2013 wait here until green light shows",
+  "shorthand": "3W"
+ },
+ {
+  "code": "7011.1-V2",
+  "name": "4-way control \u2013 wait here until green light shows",
+  "shorthand": "4W"
+ },
+ {
+  "code": "7011.2",
+  "name": "Pedestrian crossing \u2013 when red light shows wait here",
+  "shorthand": ""
+ },
+ {
+  "code": "7021",
+  "name": "Traffic under signal control",
+  "shorthand": "TUSC"
+ },
+ {
+  "code": "7022",
+  "name": "Joining traffic not signal controlled",
+  "shorthand": ""
+ },
+ {
+  "code": "7019",
+  "name": "Light signals not in use",
+  "shorthand": ""
+ },
+ {
+  "code": "543.1",
+  "name": "Part-time signals (plate)",
+  "shorthand": ""
+ },
+ {
+  "code": "7023",
+  "name": "Stop (Stop/Go board)",
+  "shorthand": "STOP"
+ },
+ {
+  "code": "7024",
+  "name": "Go (Stop/Go board)",
+  "shorthand": "GO"
+ },
+ {
+  "code": "7031",
+  "name": "Stop \u2013 Works",
+  "shorthand": ""
+ },
+ {
+  "code": "7018-V1",
+  "name": "Temporary route for pedestrians (left)",
+  "shorthand": "PED L"
+ },
+ {
+  "code": "7018-V2",
+  "name": "Temporary route for pedestrians (right)",
+  "shorthand": "PED R"
+ },
+ {
+  "code": "7018-V3",
+  "name": "Pedestrians \u2013 use other footway",
+  "shorthand": "UOF"
+ },
+ {
+  "code": "7017-V1",
+  "name": "Pedestrians look left",
+  "shorthand": "PLL"
+ },
+ {
+  "code": "7017-V2",
+  "name": "Pedestrians look right",
+  "shorthand": "PLR"
+ },
+ {
+  "code": "7017-V3",
+  "name": "Pedestrians look both ways",
+  "shorthand": "PLB"
+ },
+ {
+  "code": "7016",
+  "name": "Crossing not in use",
+  "shorthand": "CNIU"
+ },
+ {
+  "code": "544.1",
+  "name": "Pedestrians in road ahead",
+  "shorthand": "PIR"
+ },
+ {
+  "code": "544",
+  "name": "Pedestrian crossing ahead",
+  "shorthand": ""
+ },
+ {
+  "code": "7018.1",
+  "name": "Cyclists dismount and use footway",
+  "shorthand": "CD"
+ },
+ {
+  "code": "601.1",
+  "name": "Stop",
+  "shorthand": ""
+ },
+ {
+  "code": "602",
+  "name": "Give way",
+  "shorthand": ""
+ },
+ {
+  "code": "615",
+  "name": "Give way to oncoming vehicles",
+  "shorthand": "GW"
+ },
+ {
+  "code": "615.1",
+  "name": "Priority over oncoming vehicles",
+  "shorthand": "PRI"
+ },
+ {
+  "code": "616",
+  "name": "No entry",
+  "shorthand": "NE"
+ },
+ {
+  "code": "619",
+  "name": "No motor vehicles",
+  "shorthand": ""
+ },
+ {
+  "code": "620",
+  "name": "Except for access (plate)",
+  "shorthand": ""
+ },
+ {
+  "code": "612",
+  "name": "No right turn",
+  "shorthand": ""
+ },
+ {
+  "code": "613",
+  "name": "No left turn",
+  "shorthand": ""
+ },
+ {
+  "code": "606A",
+  "name": "Ahead only",
+  "shorthand": ""
+ },
+ {
+  "code": "606L",
+  "name": "Turn left",
+  "shorthand": ""
+ },
+ {
+  "code": "606R",
+  "name": "Turn right",
+  "shorthand": ""
+ },
+ {
+  "code": "609L",
+  "name": "Turn left ahead",
+  "shorthand": ""
+ },
+ {
+  "code": "609R",
+  "name": "Turn right ahead",
+  "shorthand": ""
+ },
+ {
+  "code": "670-10",
+  "name": "Maximum speed 10 mph",
+  "shorthand": "10"
+ },
+ {
+  "code": "670-20",
+  "name": "Maximum speed 20 mph",
+  "shorthand": "20"
+ },
+ {
+  "code": "670-30",
+  "name": "Maximum speed 30 mph",
+  "shorthand": "30"
+ },
+ {
+  "code": "670-40",
+  "name": "Maximum speed 40 mph",
+  "shorthand": "40"
+ },
+ {
+  "code": "670-50",
+  "name": "Maximum speed 50 mph",
+  "shorthand": "50"
+ },
+ {
+  "code": "671",
+  "name": "National speed limit applies",
+  "shorthand": "NSL"
+ },
+ {
+  "code": "7010.1a",
+  "name": "Road ahead closed",
+  "shorthand": "RAC"
+ },
+ {
+  "code": "2702",
+  "name": "Start of temporary diversion route",
+  "shorthand": "DIV"
+ },
+ {
+  "code": "2703",
+  "name": "Diversion route from junction ahead",
+  "shorthand": "DIV J"
+ },
+ {
+  "code": "2704",
+  "name": "Direction of diversion route",
+  "shorthand": "DIV ARR"
+ },
+ {
+  "code": "7301-V1",
+  "name": "Works access",
+  "shorthand": "WA"
+ },
+ {
+  "code": "7302",
+  "name": "Works exit",
+  "shorthand": "WE"
+ },
+ {
+  "code": "7304",
+  "name": "Works traffic \u2013 direction at junction ahead",
+  "shorthand": ""
+ },
+ {
+  "code": "7306",
+  "name": "Works traffic \u2013 site access ahead",
+  "shorthand": ""
+ },
+ {
+  "code": "7404",
+  "name": "Vehicle working on highway (plate)",
+  "shorthand": ""
+ },
+ {
+  "code": "7002.1",
+  "name": "Overnight road works dates \u2013 delays likely",
+  "shorthand": ""
+ },
+ {
+  "code": "511-V1",
+  "name": "Reduce speed now",
+  "shorthand": "RSN"
+ },
+ {
+  "code": "511-V2",
+  "name": "Heavy plant crossing",
+  "shorthand": "HPC"
+ },
+ {
+  "code": "563",
+  "name": "Accident ahead",
+  "shorthand": ""
+ },
+ {
+  "code": "563V2",
+  "name": "Blasting danger ahead",
+  "shorthand": ""
+ },
+ {
+  "code": "563V6",
+  "name": "Fallen tree ahead",
+  "shorthand": ""
+ },
+ {
+  "code": "563V10",
+  "name": "Overhead cable repairs ahead",
+  "shorthand": ""
+ },
+ {
+  "code": "563V12",
+  "name": "Road liable to flooding ahead",
+  "shorthand": ""
+ },
+ {
+  "code": "554F",
+  "name": "Flooding ahead",
+  "shorthand": ""
+ },
+ {
+  "code": "554.2",
+  "name": "Risk of ice ahead",
+  "shorthand": ""
+ },
+ {
+  "code": "556.1",
+  "name": "Soft verges ahead",
+  "shorthand": ""
+ },
+ {
+  "code": "557.1",
+  "name": "Road hump ahead",
+  "shorthand": ""
+ },
+ {
+  "code": "575",
+  "name": "Large vehicles in middle of road (narrow carriageway)",
+  "shorthand": ""
+ },
+ {
+  "code": "583",
+  "name": "Slow moving vehicles on incline",
+  "shorthand": ""
+ },
+ {
+  "code": "584.1",
+  "name": "Traffic queues likely (variant)",
+  "shorthand": "QL"
+ },
+ {
+  "code": "7292",
+  "name": "Wide loads \u2013 follow diversion",
+  "shorthand": ""
+ },
+ {
+  "code": "7001.1",
+  "name": "Supplementary plate (legend varies)",
+  "shorthand": ""
+ },
+ {
+  "code": "570",
+  "name": "Hazard extends for distance (plate)",
+  "shorthand": "FOR"
+ },
+ {
+  "code": "572",
+  "name": "Distance to hazard (plate)",
+  "shorthand": "DIST"
+ },
+ {
+  "code": "572a",
+  "name": "Distance to hazard \u2013 1 mile (plate)",
+  "shorthand": ""
+ },
+ {
+  "code": "573",
+  "name": "Distance and direction to hazard (plate)",
+  "shorthand": ""
+ },
+ {
+  "code": "645",
+  "name": "End (of restriction) plate",
+  "shorthand": ""
+ },
+ {
+  "code": "954",
+  "name": "Except buses (plate)",
+  "shorthand": ""
+ },
+ {
+  "code": "954.3",
+  "name": "Except buses and cycles (plate)",
+  "shorthand": ""
+ },
+ {
+  "code": "620.1",
+  "name": "Except for loading (plate)",
+  "shorthand": ""
+ },
+ {
+  "code": "501",
+  "name": "Junction ahead controlled by STOP or GIVE WAY",
+  "shorthand": ""
+ },
+ {
+  "code": "502",
+  "name": "Stop in 100 yards",
+  "shorthand": ""
+ },
+ {
+  "code": "503",
+  "name": "Give way in 50 yards",
+  "shorthand": ""
+ },
+ {
+  "code": "504.1",
+  "name": "Crossroads ahead",
+  "shorthand": "XR"
+ },
+ {
+  "code": "505.1L",
+  "name": "T-junction ahead (left)",
+  "shorthand": ""
+ },
+ {
+  "code": "505.1R",
+  "name": "T-junction ahead (right)",
+  "shorthand": ""
+ },
+ {
+  "code": "506.1L",
+  "name": "Side road ahead (left)",
+  "shorthand": ""
+ },
+ {
+  "code": "506.1R",
+  "name": "Side road ahead (right)",
+  "shorthand": ""
+ },
+ {
+  "code": "507.1L",
+  "name": "Staggered junction ahead (left first)",
+  "shorthand": ""
+ },
+ {
+  "code": "507.1R",
+  "name": "Staggered junction ahead (right first)",
+  "shorthand": ""
+ },
+ {
+  "code": "508.1",
+  "name": "Traffic merges from the left",
+  "shorthand": "MRG L"
+ },
+ {
+  "code": "508.1R",
+  "name": "Traffic merges from the right",
+  "shorthand": "MRG R"
+ },
+ {
+  "code": "509.1",
+  "name": "Traffic merges onto main carriageway from left",
+  "shorthand": ""
+ },
+ {
+  "code": "510",
+  "name": "Roundabout ahead",
+  "shorthand": ""
+ },
+ {
+  "code": "512L",
+  "name": "Bend to the left",
+  "shorthand": ""
+ },
+ {
+  "code": "512R",
+  "name": "Bend to the right",
+  "shorthand": ""
+ },
+ {
+  "code": "513L",
+  "name": "Double bend, first to the left",
+  "shorthand": ""
+ },
+ {
+  "code": "513R",
+  "name": "Double bend, first to the right",
+  "shorthand": ""
+ },
+ {
+  "code": "519",
+  "name": "Single lane \u2013 road wide enough for one line of vehicles",
+  "shorthand": "SL"
+ },
+ {
+  "code": "522",
+  "name": "Two-way traffic across one-way road",
+  "shorthand": ""
+ },
+ {
+  "code": "7205-V2",
+  "name": "Lanes available at road works (variant 2)",
+  "shorthand": ""
+ },
+ {
+  "code": "7205-V3",
+  "name": "Lanes available at road works (variant 3)",
+  "shorthand": ""
+ },
+ {
+  "code": "7205-V4",
+  "name": "Lanes available at road works (variant 4)",
+  "shorthand": ""
+ },
+ {
+  "code": "530",
+  "name": "Maximum headroom (imperial)",
+  "shorthand": ""
+ },
+ {
+  "code": "530M",
+  "name": "Maximum headroom (metric)",
+  "shorthand": ""
+ },
+ {
+  "code": "530A",
+  "name": "Maximum headroom (metric + imperial)",
+  "shorthand": ""
+ },
+ {
+  "code": "830.3-V1",
+  "name": "Stay in lane",
+  "shorthand": ""
+ },
+ {
+  "code": "830.3-V2",
+  "name": "Get in lane",
+  "shorthand": ""
+ },
+ {
+  "code": "811",
+  "name": "Priority over oncoming vehicles (blue)",
+  "shorthand": ""
+ },
+ {
+  "code": "811.1-V1",
+  "name": "Priority over oncoming vehicles (variant)",
+  "shorthand": ""
+ },
+ {
+  "code": "560",
+  "name": "Hazard marker \u2013 edge of carriageway",
+  "shorthand": ""
+ },
+ {
+  "code": "561",
+  "name": "Hazard marker \u2013 obstruction",
+  "shorthand": ""
+ },
+ {
+  "code": "577",
+  "name": "Traffic cone",
+  "shorthand": ""
+ },
+ {
+  "code": "578",
+  "name": "Traffic cylinder",
+  "shorthand": ""
+ },
+ {
+  "code": "544.2",
+  "name": "Frail or disabled pedestrians crossing",
+  "shorthand": ""
+ },
+ {
+  "code": "545",
+  "name": "Children",
+  "shorthand": ""
+ },
+ {
+  "code": "546",
+  "name": "School ahead",
+  "shorthand": ""
+ },
+ {
+  "code": "547.1",
+  "name": "School crossing patrol ahead",
+  "shorthand": ""
+ },
+ {
+  "code": "547.3",
+  "name": "No footway for distance",
+  "shorthand": ""
+ },
+ {
+  "code": "547.4-V1",
+  "name": "Disabled pedestrians crossing",
+  "shorthand": ""
+ },
+ {
+  "code": "547.4-V2",
+  "name": "Blind pedestrians crossing",
+  "shorthand": ""
+ },
+ {
+  "code": "625.1",
+  "name": "Pedestrians prohibited",
+  "shorthand": "NO PED"
+ },
+ {
+  "code": "950",
+  "name": "Cycle route ahead",
+  "shorthand": ""
+ },
+ {
+  "code": "950.1VCC",
+  "name": "Cycles crossing ahead",
+  "shorthand": ""
+ },
+ {
+  "code": "951",
+  "name": "No cycling",
+  "shorthand": ""
+ },
+ {
+  "code": "955",
+  "name": "Route for pedal cycles only",
+  "shorthand": ""
+ },
+ {
+  "code": "956",
+  "name": "Shared route \u2013 pedestrians and cycles",
+  "shorthand": ""
+ },
+ {
+  "code": "957",
+  "name": "Segregated route \u2013 pedestrians and cycles",
+  "shorthand": ""
+ },
+ {
+  "code": "958.1",
+  "name": "With-flow cycle lane ahead",
+  "shorthand": ""
+ },
+ {
+  "code": "959.1",
+  "name": "With-flow cycle lane",
+  "shorthand": ""
+ },
+ {
+  "code": "952",
+  "name": "Buses prohibited",
+  "shorthand": ""
+ },
+ {
+  "code": "953.3",
+  "name": "Buses only",
+  "shorthand": ""
+ },
+ {
+  "code": "960",
+  "name": "Contra-flow bus lane",
+  "shorthand": ""
+ },
+ {
+  "code": "962",
+  "name": "Bus lane at junction ahead",
+  "shorthand": ""
+ },
+ {
+  "code": "964",
+  "name": "End of bus lane",
+  "shorthand": ""
+ },
+ {
+  "code": "607",
+  "name": "One-way traffic (blue)",
+  "shorthand": "OW"
+ },
+ {
+  "code": "652",
+  "name": "One-way traffic (rectangular)",
+  "shorthand": ""
+ },
+ {
+  "code": "810L",
+  "name": "One way (left)",
+  "shorthand": ""
+ },
+ {
+  "code": "810R",
+  "name": "One way (right)",
+  "shorthand": ""
+ },
+ {
+  "code": "611",
+  "name": "Pass either side",
+  "shorthand": ""
+ },
+ {
+  "code": "611.1",
+  "name": "Mini-roundabout",
+  "shorthand": ""
+ },
+ {
+  "code": "614",
+  "name": "No U-turns",
+  "shorthand": ""
+ },
+ {
+  "code": "617",
+  "name": "All vehicles prohibited (except pushed)",
+  "shorthand": ""
+ },
+ {
+  "code": "618.1A",
+  "name": "All vehicles prohibited",
+  "shorthand": ""
+ },
+ {
+  "code": "618.1B",
+  "name": "All vehicles prohibited except access (times)",
+  "shorthand": ""
+ },
+ {
+  "code": "619.1",
+  "name": "Motor vehicles except solo motorcycles prohibited",
+  "shorthand": ""
+ },
+ {
+  "code": "622.1A",
+  "name": "Weight limit 7.5t (bridge/structure)",
+  "shorthand": ""
+ },
+ {
+  "code": "626.2A",
+  "name": "Goods vehicles over 7.5t prohibited",
+  "shorthand": ""
+ },
+ {
+  "code": "629",
+  "name": "Width limit (imperial)",
+  "shorthand": ""
+ },
+ {
+  "code": "629A",
+  "name": "Width limit (metric + imperial)",
+  "shorthand": ""
+ },
+ {
+  "code": "629.1",
+  "name": "Length limit",
+  "shorthand": ""
+ },
+ {
+  "code": "629.2A",
+  "name": "Height limit (metric + imperial)",
+  "shorthand": ""
+ },
+ {
+  "code": "632",
+  "name": "No overtaking",
+  "shorthand": ""
+ },
+ {
+  "code": "633",
+  "name": "Stop \u2013 Police",
+  "shorthand": ""
+ },
+ {
+  "code": "636",
+  "name": "No waiting",
+  "shorthand": ""
+ },
+ {
+  "code": "642",
+  "name": "No stopping (clearway)",
+  "shorthand": ""
+ },
+ {
+  "code": "816",
+  "name": "No through road",
+  "shorthand": ""
+ },
+ {
+  "code": "817",
+  "name": "No through road from junction ahead (left)",
+  "shorthand": ""
+ },
+ {
+  "code": "817R",
+  "name": "No through road from junction ahead (right)",
+  "shorthand": ""
+ },
+ {
+  "code": "820V2",
+  "name": "Road unsuitable for HGVs",
+  "shorthand": ""
+ },
+ {
+  "code": "670-60",
+  "name": "Maximum speed 60 mph",
+  "shorthand": "60"
+ },
+ {
+  "code": "670-70",
+  "name": "Maximum speed 70 mph",
+  "shorthand": "70"
+ },
+ {
+  "code": "674",
+  "name": "20 mph zone",
+  "shorthand": ""
+ },
+ {
+  "code": "7032",
+  "name": "New 30 mph limit starts",
+  "shorthand": ""
+ },
+ {
+  "code": "7294-V20",
+  "name": "Max speed 20 mph (at works)",
+  "shorthand": ""
+ },
+ {
+  "code": "7294-V30",
+  "name": "Max speed 30 mph (at works)",
+  "shorthand": ""
+ },
+ {
+  "code": "513.2-V10",
+  "name": "Advisory max speed 10 mph (plate)",
+  "shorthand": ""
+ },
+ {
+  "code": "513.2-V20",
+  "name": "Advisory max speed 20 mph (plate)",
+  "shorthand": ""
+ },
+ {
+  "code": "513.2-V30",
+  "name": "Advisory max speed 30 mph (plate)",
+  "shorthand": ""
+ },
+ {
+  "code": "2702L",
+  "name": "Start of temporary diversion (left)",
+  "shorthand": "DIV"
+ },
+ {
+  "code": "2702V",
+  "name": "End of temporary diversion",
+  "shorthand": "DIV END"
+ },
+ {
+  "code": "2703V",
+  "name": "Diversion route from junction ahead (variant)",
+  "shorthand": ""
+ },
+ {
+  "code": "2704V",
+  "name": "Direction of diversion route (variant)",
+  "shorthand": ""
+ },
+ {
+  "code": "2706",
+  "name": "Roundabout ahead \u2013 diversion route",
+  "shorthand": ""
+ },
+ {
+  "code": "2716",
+  "name": "Junction ahead \u2013 diversion, follow symbol",
+  "shorthand": ""
+ },
+ {
+  "code": "7301-V2",
+  "name": "Works access (variant)",
+  "shorthand": ""
+ },
+ {
+  "code": "7301-V3",
+  "name": "Works traffic only",
+  "shorthand": ""
+ },
+ {
+  "code": "7301-V4",
+  "name": "No works traffic",
+  "shorthand": ""
+ },
+ {
+  "code": "829.1",
+  "name": "Police \u2013 Slow",
+  "shorthand": ""
+ },
+ {
+  "code": "829.2-V2",
+  "name": "Police \u2013 Collision",
+  "shorthand": ""
+ },
+ {
+  "code": "770",
+  "name": "Level crossing with gate or barrier ahead",
+  "shorthand": ""
+ },
+ {
+  "code": "771",
+  "name": "Level crossing without gate or barrier ahead",
+  "shorthand": ""
+ }
+]

@@ -1,0 +1,200 @@
+{
+  "job_ref": "JOB-24017",
+  "road": "Fenwick Road (made-up), 30 mph single carriageway",
+  "speed_limit_mph": 30,
+  "layout_type": "Shuttle lane closure with 2-way portable traffic signals",
+  "approaches": {
+    "A": "from the north (town centre side)",
+    "B": "from the south"
+  },
+  "requirements": [
+    {
+      "req_id": "A1",
+      "description": "Road works ahead (approach A)",
+      "item": "sign",
+      "sign_code": "7001",
+      "qty_min": 1,
+      "approach": "A",
+      "order": 1,
+      "rules": "left verge facing approach A traffic, frame weighted with sandbags"
+    },
+    {
+      "req_id": "A2",
+      "description": "Traffic signals ahead (approach A)",
+      "item": "sign",
+      "sign_code": "543",
+      "qty_min": 1,
+      "approach": "A",
+      "order": 2,
+      "rules": "left verge facing approach A traffic, frame weighted with sandbags"
+    },
+    {
+      "req_id": "A3",
+      "description": "Road narrows on both sides (approach A)",
+      "item": "sign",
+      "sign_code": "516",
+      "qty_min": 1,
+      "approach": "A",
+      "order": 3,
+      "rules": "left verge facing approach A traffic, frame weighted with sandbags"
+    },
+    {
+      "req_id": "A4",
+      "description": "Single file traffic plate, fitted under the road narrows sign (approach A)",
+      "item": "sign",
+      "sign_code": "518",
+      "qty_min": 1,
+      "approach": "A",
+      "order": 3,
+      "rules": "left verge facing approach A traffic, frame weighted with sandbags"
+    },
+    {
+      "req_id": "A5",
+      "description": "When red light shows wait here, at the stop line (approach A)",
+      "item": "sign",
+      "sign_code": "7011-V1",
+      "qty_min": 1,
+      "approach": "A",
+      "order": 4,
+      "rules": "left verge facing approach A traffic, frame weighted with sandbags"
+    },
+    {
+      "req_id": "A6",
+      "description": "Portable signal head at the stop line (approach A)",
+      "item": "portable_signals",
+      "sign_code": null,
+      "qty_min": 1,
+      "approach": "A",
+      "order": 4,
+      "rules": "nearside of approach A at the stop line, facing approach A traffic"
+    },
+    {
+      "req_id": "B1",
+      "description": "Road works ahead (approach B)",
+      "item": "sign",
+      "sign_code": "7001",
+      "qty_min": 1,
+      "approach": "B",
+      "order": 1,
+      "rules": "left verge facing approach B traffic, frame weighted with sandbags"
+    },
+    {
+      "req_id": "B2",
+      "description": "Traffic signals ahead (approach B)",
+      "item": "sign",
+      "sign_code": "543",
+      "qty_min": 1,
+      "approach": "B",
+      "order": 2,
+      "rules": "left verge facing approach B traffic, frame weighted with sandbags"
+    },
+    {
+      "req_id": "B3",
+      "description": "Road narrows on both sides (approach B)",
+      "item": "sign",
+      "sign_code": "516",
+      "qty_min": 1,
+      "approach": "B",
+      "order": 3,
+      "rules": "left verge facing approach B traffic, frame weighted with sandbags"
+    },
+    {
+      "req_id": "B4",
+      "description": "Single file traffic plate, fitted under the road narrows sign (approach B)",
+      "item": "sign",
+      "sign_code": "518",
+      "qty_min": 1,
+      "approach": "B",
+      "order": 3,
+      "rules": "left verge facing approach B traffic, frame weighted with sandbags"
+    },
+    {
+      "req_id": "B5",
+      "description": "When red light shows wait here, at the stop line (approach B)",
+      "item": "sign",
+      "sign_code": "7011-V1",
+      "qty_min": 1,
+      "approach": "B",
+      "order": 4,
+      "rules": "left verge facing approach B traffic, frame weighted with sandbags"
+    },
+    {
+      "req_id": "B6",
+      "description": "Portable signal head at the stop line (approach B)",
+      "item": "portable_signals",
+      "sign_code": null,
+      "qty_min": 1,
+      "approach": "B",
+      "order": 4,
+      "rules": "nearside of approach B at the stop line, facing approach B traffic"
+    },
+    {
+      "req_id": "S1",
+      "description": "Cone taper and longitudinal cones past the works",
+      "item": "cone",
+      "sign_code": null,
+      "qty_min": 30,
+      "approach": "site",
+      "order": null,
+      "rules": "continuous, upright, smooth taper on both approaches"
+    },
+    {
+      "req_id": "S2",
+      "description": "Pedestrian barrier around the works on the left footway",
+      "item": "barrier",
+      "sign_code": null,
+      "qty_min": 4,
+      "approach": "site",
+      "order": null,
+      "rules": "continuous, no gaps into the carriageway"
+    },
+    {
+      "req_id": "S3",
+      "description": "Clear safety zone between cones and the works (0.5 m minimum at 30 mph)",
+      "item": "other",
+      "sign_code": null,
+      "qty_min": 1,
+      "approach": "site",
+      "order": null,
+      "rules": "no kit, spoil or people in the safety zone"
+    }
+  ],
+  "photos": [
+    {
+      "photo_id": "P1",
+      "view": "Approach A from about 80 m, looking towards the works",
+      "taken_at": "2026-12-14T08:20:00+00:00",
+      "lighting": "day"
+    },
+    {
+      "photo_id": "P2",
+      "view": "Approach A stop line close up",
+      "taken_at": "2026-12-14T08:21:00+00:00",
+      "lighting": "day"
+    },
+    {
+      "photo_id": "P3",
+      "view": "Works area from the footway: taper, cones, safety zone",
+      "taken_at": "2026-12-14T08:22:00+00:00",
+      "lighting": "day"
+    },
+    {
+      "photo_id": "P4",
+      "view": "Approach B stop line close up",
+      "taken_at": "2026-12-14T08:24:00+00:00",
+      "lighting": "day"
+    },
+    {
+      "photo_id": "P5",
+      "view": "Approach B from about 80 m, looking towards the works",
+      "taken_at": "2026-12-14T08:25:00+00:00",
+      "lighting": "day"
+    },
+    {
+      "photo_id": "P6",
+      "view": "Pedestrian route on the left footway",
+      "taken_at": "2026-12-14T08:26:00+00:00",
+      "lighting": "day"
+    }
+  ]
+}

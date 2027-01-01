@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "job_ref": "JOB-24017",
+  "operative_id": "OP-112",
+  "recorded_at": "2026-12-14T11:47:00+00:00",
+  "record_type": "periodic_inspection",
+  "transcript": "Quick one on Fenwick Road, the lights went green both ends for a few seconds and a van nearly clipped the bus coming through. I've switched them to all red and I'm on stop go now with the boards. Also one of the TSA signs has blown over, I've stood it back up.",
+  "equipment": [
+    {
+      "item": "stop_go_board",
+      "sign_code": null,
+      "quantity": null,
+      "status": "installed",
+      "location": null,
+      "notes": "Manual control after signal fault",
+      "source_text": "I'm on stop go now with the boards"
+    },
+    {
+      "item": "sign",
+      "sign_code": "543",
+      "quantity": 1,
+      "status": "checked",
+      "location": null,
+      "notes": "Blown over, reinstated by TMO",
+      "source_text": "one of the TSA signs has blown over, I've stood it back up"
+    }
+  ],
+  "traffic_control": {
+    "method": "stop_go",
+    "operational": null,
+    "checks_stated": [],
+    "source_text": "I'm on stop go now with the boards"
+  },
+  "risk_assessment": [],
+  "checks_covered": [
+    {
+      "check": "traffic_control",
+      "source_text": "I've switched them to all red and I'm on stop go now"
+    },
+    {
+      "check": "damage_or_displacement",
+      "source_text": "one of the TSA signs has blown over"
+    }
+  ],
+  "missing_checks": [
+    "signs",
+    "cones_taper",
+    "pedestrian_route"
+  ],
+  "safety_flags": [
+    {
+      "level": "stop_work",
+      "reason": "Portable signals showed green on both approaches; near miss between a van and a bus",
+      "source_text": "the lights went green both ends for a few seconds and a van nearly clipped the bus"
+    },
+    {
+      "level": "urgent",
+      "reason": "Traffic signals ahead sign blown over (TMO has reinstated it)",
+      "source_text": "one of the TSA signs has blown over"
+    }
+  ],
+  "needs_confirmation": [],
+  "status": "safety_alert",
+  "readback": "Safety alert sent to your supervisor. Make the area safe and call them now. Recorded: lights showed green both ends, near miss, now on stop go. Signals ahead sign blown over and stood back up."
+}

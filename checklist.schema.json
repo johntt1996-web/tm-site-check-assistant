@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tm-site-check/checklist-record/1.0",
+  "title": "TMO voice checklist record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "job_ref", "operative_id", "recorded_at", "record_type", "transcript", "equipment", "traffic_control", "risk_assessment", "checks_covered", "missing_checks", "safety_flags", "needs_confirmation", "status", "readback"],
+  "$defs": {
+    "source_text": {"type": "string", "minLength": 2, "description": "Words copied verbatim from the transcript"},
+    "check": {"enum": ["signs", "cones_taper", "traffic_control", "pedestrian_route", "safety_zone", "sign_ballast", "lighting", "weather", "visibility", "traffic_speed_volume", "pedestrians_cyclists", "overhead_underground_hazards", "ppe", "escape_route", "all_kit_removed", "carriageway_clear", "signals_removed", "area_left_safe", "damage_or_displacement"]}
+  },
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "job_ref": {"type": "string"},
+    "operative_id": {"type": "string"},
+    "recorded_at": {"type": "string", "format": "date-time"},
+    "record_type": {"enum": ["setup_check", "dynamic_risk_assessment", "removal_check", "periodic_inspection"]},
+    "transcript": {"type": "string", "description": "Exact transcript received, kept for audit"},
+    "equipment": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["item", "sign_code", "quantity", "status", "source_text"],
+        "properties": {
+          "item": {"enum": ["sign", "cone", "cone_weight", "lamp", "sandbag", "barrier", "portable_signals", "stop_go_board", "ramp", "other"]},
+          "sign_code": {"type": ["string", "null"], "description": "Code from sign_codes.json; null if not a sign or unsure"},
+          "quantity": {"type": ["integer", "null"], "minimum": 0},
+          "status": {"enum": ["installed", "removed", "checked", "damaged", "missing"]},
+          "location": {"type": ["string", "null"]},
+          "notes": {"type": ["string", "null"]},
+          "source_text": {"$ref": "#/$defs/source_text"}
+        }
+      }
+    },
+    "traffic_control": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["method", "operational", "checks_stated", "source_text"],
+      "properties": {
+        "method": {"enum": ["portable_signals_2way", "portable_signals_3way", "portable_signals_4way", "stop_go", "priority_signs", "give_and_take", "none", null]},
+        "operational": {"type": ["boolean", "null"]},
+        "checks_stated": {"type": "array", "items": {"enum": ["heads_aligned", "timings_set", "all_red_set", "detectors_working", "battery_ok", "manual_override_tested"]}},
+        "source_text": {"type": ["string", "null"]}
+      }
+    },
+    "risk_assessment": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["topic", "finding", "control", "source_text"],
+        "properties": {
+          "topic": {"$ref": "#/$defs/check"},
+          "finding": {"type": "string"},
+          "control": {"type": ["string", "null"]},
+          "source_text": {"$ref": "#/$defs/source_text"}
+        }
+      }
+    },
+    "checks_covered": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["check", "source_text"],
+        "properties": {"check": {"$ref": "#/$defs/check"}, "source_text": {"$ref": "#/$defs/source_text"}}
+      }
+    },
+    "missing_checks": {"type": "array", "items": {"$ref": "#/$defs/check"}},
+    "safety_flags": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["level", "reason", "source_text"],
+        "properties": {
+          "level": {"enum": ["stop_work", "urgent", "info"]},
+          "reason": {"type": "string"},
+          "source_text": {"$ref": "#/$defs/source_text"}
+        }
+      }
+    },
+    "needs_confirmation": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["field", "heard", "question"],
+        "properties": {"field": {"type": "string"}, "heard": {"type": ["string", "null"]}, "question": {"type": "string", "maxLength": 120}}
+      }
+    },
+    "status": {"enum": ["complete", "needs_confirmation", "safety_alert"]},
+    "readback": {"type": "string", "maxLength": 400}
+  }
+}
